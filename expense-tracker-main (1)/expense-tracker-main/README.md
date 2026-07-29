@@ -193,7 +193,7 @@ http://localhost:3000
 ## Users
 
 ```
-Name
+Name Ankit Kumar
 Email
 Password
 ```
@@ -275,9 +275,9 @@ This project is licensed under the MIT License.
 ---
 # 👨‍💻 Author
 
-**Name:** Aditya Raj
+**Name:** Ankit Kumar
 
-**Intern ID:** CITS5546
+**Intern ID:** CITS7419
 
 **GitHub:** https://github.com/araj67995
 
